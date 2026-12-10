@@ -6,7 +6,7 @@ Sistema de información integral (móvil y web) diseñado para automatizar la re
 
 ## ¿De qué trata el proyecto?
 
-**SGA-ASOTOTA** es una solución tecnológica con arquitectura cliente-servidor y respaldo en la nube que reemplaza el manejo manual de planillas físicas y hojas de cálculo compartidas en el acopio y comercialización de aproximadamente **3.800 litros diarios de leche cruda** provenientes de **206 productores** locales.
+**ASOTOTA** es una solución tecnológica con arquitectura cliente-servidor y respaldo en la nube que reemplaza el manejo manual de planillas físicas y hojas de cálculo compartidas en el acopio y comercialización de aproximadamente **3.800 litros diarios de leche cruda** provenientes de **206 productores** locales.
 
 El sistema cuenta con una **aplicación móvil con soporte Offline** (pensada para zonas de páramo sin cobertura de red) donde los recolectores registran los litros en tiempo real bajo un esquema de **registro único inmutable**, sincronizando los datos automáticamente al recuperar conexión. Por otro lado, ofrece un **panel administrativo web** donde se gestionan tarifas diferenciadas (Asociados y Afiliados), ventas de concentrados e insumos y el cálculo automático de pagos quincenales con emisión de comprobantes en PDF.
 
