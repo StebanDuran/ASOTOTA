@@ -60,12 +60,3 @@ Proyecto desarrollado por aprendices del **Servicio Nacional de Aprendizaje (SEN
 * **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)
 * **Ficha:** 3490984
 * **Grupo:** 1
-
----
-
-## Reglas de Negocio Clave
-
-* **Inmutabilidad de registros (RN-03):** Un registro de litros sincronizado no puede ser eliminado ni alterado por recolectores o productores; cualquier ajuste requiere anulación auditada por el Administrador.
-* **Cierres quincenales bloqueados (RN-01):** Una vez cerrado un periodo de liquidación, los litros y precios históricos quedan bloqueados contra modificaciones.
-* **Tarifas diferenciadas (RN-02):** Los cambios de precio por litro aplican únicamente para periodos futuros, respetando la distinción entre productores *Asociados* y *Afiliados*.
-* **Validación por ruta (RN-04):** Cada recolector solo puede registrar entregas de los productores asignados a su ruta diaria.
