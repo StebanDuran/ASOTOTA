@@ -1,4 +1,4 @@
-# SGA-ASOTOTA — Sistema de Gestión Lechera y Comercialización
+# ASOTOTA — Sistema de Gestión Lechera y Comercialización
 
 Sistema de información integral (móvil y web) diseñado para automatizar la recolección diaria de leche en campo, el control de rutas, la gestión de inventario de insumos y las liquidaciones quincenales de la asociación **ASOTOTA** (Tota e Iza, Boyacá).
 
