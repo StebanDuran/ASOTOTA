@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🥛 SGA-ASOTOTA — Sistema de Gestión Lechera y Comercialización
 
 Sistema de información integral (móvil y web) diseñado para automatizar la recolección diaria de leche en campo, el control de rutas, la gestión de inventario de insumos y las liquidaciones quincenales de la asociación **ASOTOTA** (Tota e Iza, Boyacá).
@@ -57,6 +58,10 @@ Proyecto desarrollado por aprendices del **Servicio Nacional de Aprendizaje (SEN
 * **Johan Sebastián Nossa Quiroga**
 * **Juan Pablo Aranguren Vargas**
 
+=======
+# proyecto asotota
+### Servicio Nacional de Aprendizaje (SENA) | Regional Boyacá – Centro Minero
+>>>>>>> 3f26aa8741f000bfb74327357168a1c258c1abb3
 **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)  
 **Ficha:** `3490984`  
 **Grupo:** `1`
