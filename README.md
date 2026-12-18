@@ -57,10 +57,10 @@ El sistema está diseñado bajo una **arquitectura modular** que permite escalar
 
 Proyecto desarrollado por aprendices del **Servicio Nacional de Aprendizaje (SENA) — Centro Minero (Sogamoso, Boyacá)**:
 
-* **Wilmer Esteban Durán Patiño** @StebanDuran - Owner
-* **Yeison Santiago Murcia Velásquez** @yeisonyt123 - Development
-* **Johan Sebastián Nossa Quiroga** @sebastiannossaq-sketch - Development
-* **Juan Pablo Aranguren Vargas** @juanpabloarangurenvargas13-design - Scrum Master
+* **Wilmer Esteban Durán Patiño** [@StebanDuran] - Owner
+* **Yeison Santiago Murcia Velásquez** [@yeisonyt123] - Development
+* **Johan Sebastián Nossa Quiroga** [@sebastiannossaq-sketch] - Development
+* **Juan Pablo Aranguren Vargas** [@juanpabloarangurenvargas13-design] - Scrum Master
 
 * **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)
 * **Ficha:** 3490984
