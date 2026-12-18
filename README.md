@@ -6,7 +6,7 @@ Sistema de información integral (móvil y web) diseñado para automatizar la re
 
 ## ¿De qué trata el proyecto?
 
-**ASOTOTA** es una solución tecnológica con arquitectura cliente-servidor y respaldo en la nube que reemplaza el manejo manual de planillas físicas y hojas de cálculo compartidas en el acopio y comercialización de aproximadamente **3.800 litros diarios de leche cruda** provenientes de **206 productores** locales.
+**   ASOTOTA** es una solución tecnológica con arquitectura cliente-servidor y respaldo en la nube que reemplaza el manejo manual de planillas físicas y hojas de cálculo compartidas en el acopio y comercialización de aproximadamente **3.800 litros diarios de leche cruda** provenientes de **206 productores** locales.
 
 El sistema cuenta con una **aplicación móvil con soporte Offline** (pensada para zonas de páramo sin cobertura de red) donde los recolectores registran los litros en tiempo real bajo un esquema de **registro único inmutable**, sincronizando los datos automáticamente al recuperar conexión. Por otro lado, ofrece un **panel administrativo web** donde se gestionan tarifas diferenciadas (Asociados y Afiliados), ventas de concentrados e insumos y el cálculo automático de pagos quincenales con emisión de comprobantes en PDF.
 
@@ -25,6 +25,11 @@ Actualmente, la operación diaria de la asociación presenta cuellos de botella 
 
 ---
 
+## Público objetivo
+
+**ASOTOTA** está dirigido principalmente a **asociaciones, cooperativas y empresas de acopio lechero rural** que gestionan compras recurrentes a ganaderos, rutas en zonas con conectividad limitada y liquidaciones periódicas, buscando reemplazar hojas de cálculo compartidas por un sistema trazable.
+
+---
 ## Módulos Establecidos
 
 El sistema está diseñado bajo una **arquitectura modular** que permite escalar futuras integraciones:
@@ -52,10 +57,10 @@ El sistema está diseñado bajo una **arquitectura modular** que permite escalar
 
 Proyecto desarrollado por aprendices del **Servicio Nacional de Aprendizaje (SENA) — Centro Minero (Sogamoso, Boyacá)**:
 
-* **Wilmer Esteban Durán Patiño**
-* **Yeison Santiago Murcia Velásquez**
-* **Johan Sebastián Nossa Quiroga**
-* **Juan Pablo Aranguren Vargas**
+* **Wilmer Esteban Durán Patiño** @StebanDuran - Owner
+* **Yeison Santiago Murcia Velásquez** @yeisonyt123 - Development
+* **Johan Sebastián Nossa Quiroga** @sebastiannossaq-sketch - Development
+* **Juan Pablo Aranguren Vargas** @juanpabloarangurenvargas13-design - Scrum Master
 
 * **Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)
 * **Ficha:** 3490984
